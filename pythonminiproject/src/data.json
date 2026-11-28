@@ -1,0 +1,62 @@
+{
+    "assets": [
+        {
+            "asset_id": "LAP-001",
+            "name": "Dell Latitude 5440",
+            "category": "Laptop",
+            "purchase_date": "2025-08-12",
+            "condition": "Good",
+            "status": "Available"
+        },
+        {
+            "asset_id": "PRJ-001",
+            "name": "Epson EB-E01 XGA Projector",
+            "category": "Projector",
+            "purchase_date": "2024-11-20",
+            "condition": "Good",
+            "status": "Issued"
+        },
+        {
+            "asset_id": "RTR-001",
+            "name": "Cisco ISR 4321 Router",
+            "category": "Router",
+            "purchase_date": "2025-01-15",
+            "condition": "Fair",
+            "status": "Under Repair"
+        },
+        {
+            "asset_id": "KIT-001",
+            "name": "Raspberry Pi 5 IoT Lab Kit",
+            "category": "Lab Kit",
+            "purchase_date": "2026-01-10",
+            "condition": "Good",
+            "status": "Available"
+        },
+        {
+            "asset_id": "LAP-002",
+            "name": "Lenovo ThinkPad T480",
+            "category": "Laptop",
+            "purchase_date": "2021-06-05",
+            "condition": "Needs Check",
+            "status": "Retired"
+        }
+    ],
+    "transactions": [
+        {
+            "transaction_id": "TX-0001",
+            "asset_id": "LAP-001",
+            "borrower_name": "Dr. Ananya Verma",
+            "issue_date": "2026-02-01",
+            "expected_return_date": "2026-02-10",
+            "actual_return_date": "2026-02-09"
+        },
+        {
+            "transaction_id": "TX-0002",
+            "asset_id": "PRJ-001",
+            "borrower_name": "Prof. Rohan Kulkarni",
+            "issue_date": "2026-03-01",
+            "expected_return_date": "2026-03-15",
+            "actual_return_date": null
+        }
+    ]
+}

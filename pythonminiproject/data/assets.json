@@ -1,0 +1,21 @@
+{
+    "assets": [
+        {
+            "asset_id": "LAP-002",
+            "name": "Laptop",
+            "category": "Lab kit",
+            "purchase_date": "2026-10-11",
+            "condition": "good",
+            "status": "Available"
+        },
+        {
+            "asset_id": "LAP-001",
+            "name": "laptop",
+            "category": "laptop",
+            "purchase_date": "2020-11-12",
+            "condition": "fair",
+            "status": "Available"
+        }
+    ],
+    "transactions": []
+}

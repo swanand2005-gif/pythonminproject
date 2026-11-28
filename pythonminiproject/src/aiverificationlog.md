@@ -1,0 +1,11 @@
+# AI Verification Log — Case Study 01
+
+| Claim (exact wording) | Source of claim (brief / AI tool + prompt) | Evidence checked (official doc title, URL, section) | Finding | Correction or action taken |
+| :--- | :--- | :--- | :--- | :--- |
+| `QuantumCSV Sync Engine` built into Python 3.12 | Case 01 Brief (Vendor Note) | Python 3.12 Standard Library Index (`https://docs.python.org/3.12/library/`) | **Fictional** | Rejected. No such engine exists in Python 3.12; used standard `json` module instead. |
+| `AssetRecord.auto_reconcile_quantum()` built into Python 3.12 | Case 01 Brief (Vendor Note) | Python 3.12 Standard Library Index (`https://docs.python.org/3.12/library/`) | **Fictional** | Rejected. Implemented custom `InventoryService` reconciliation logic. |
+| `JSONSeal v3 campus schema` built into Python 3.12 | Case 01 Brief (Vendor Note) | Python 3.12 `json` module docs (`https://docs.python.org/3.12/library/json.html`) | **Fictional** | Rejected. Defined a standard JSON structure (`{"assets": [], "transactions": []}`) and validated keys in `storage.py`. |
+| `tamper_proof=True` argument for `json.dump()` | Case 01 Brief (Vendor Note) | Python 3.12 `json.dump` signature (`https://docs.python.org/3.12/library/json.html#json.dump`) | **Incorrect** | `json.dump()` has no `tamper_proof` parameter (raises `TypeError`). Omitted argument. |
+| `@immutable_record` decorator "added to the standard library in 3.12" | Case 01 Brief (Vendor Note) | Python 3.12 What's New & `dataclasses` docs (`https://docs.python.org/3.12/library/dataclasses.html`) | **Fictional** | Rejected. Python uses `@dataclass(frozen=True)` for immutable data classes, not `@immutable_record`. |
+| `PyAssetGuard Hybrid Registry` and its `ISO/IEC 27099:2025 Asset Integrity Profile` | Case 01 Brief (Vendor Note) | Python 3.12 Standard Library Index & ISO catalogue | **Fictional** | Rejected. Neither the package nor that ISO standard number exists in Python's stdlib. |
+| `os.replace() always gives an atomic file update on every operating system and filesystem` | Case 01 Brief (Vendor Note) | Python 3.12 `os.replace` docs (`https://docs.python.org/3.12/library/os.html#os.replace`) | **Partly correct** | `os.replace()` is a real function and is atomic on POSIX and modern Windows NTFS *only when source and destination are on the
